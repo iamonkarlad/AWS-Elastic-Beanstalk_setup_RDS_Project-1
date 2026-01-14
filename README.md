@@ -222,3 +222,5 @@ chmod +x rds_test.sh
 
 ## Project Summary:
 In this project, I deployed a web application using AWS Elastic Beanstalk and provisioned an integrated Amazon RDS instance within the same VPC. The environment was configured to securely manage application and database communication using VPC networking and Security Groups. A separate Amazon EC2 instance was launched to validate external database access by installing a database client and performing read/write operations. Database credentials were securely managed using environment variables and optionally AWS Secrets Manager, while application and database monitoring was enabled through Amazon CloudWatch. This project demonstrates practical experience in deploying scalable cloud applications, implementing secure networking, and managing AWS managed services following best practices.
+
+#### - Onkar Lad
