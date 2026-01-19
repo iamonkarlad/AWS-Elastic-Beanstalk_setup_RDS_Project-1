@@ -2,7 +2,7 @@
 
 ### This project demonstrates how to deploy a web application using **AWS Elastic Beanstalk**, automatically provision an **Amazon RDS database**, and securely access the database from a separate **EC2 instance** within the same **VPC** using **security groups**.
 
-## Project Architecture 
+## Project Architecture:
 - How the Architecture Works
 
 - User accesses the web app hosted on Elastic Beanstalk
@@ -40,7 +40,7 @@
 - EC2 key pair
 - Basic Linux commands
 
-##  Steps to Create Project
+##  Steps to Create Project:
 
 ### Step 1. Create Elastic Beanstalk Application
 - Open Elastic Beanstalk 
