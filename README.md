@@ -70,7 +70,7 @@
     - Select Engine `mysql` or other
     - Select Instance class `db.t3.small` or other
     - Storage `as needed`
-    - **USERNAME** - `ebdatabase` I
+    - **USERNAME** - `ebdatabase` 
     - **PASSWORD** - `********`
 - Create RDS in same VPC
 - ADD LoadBalancer as neededd
